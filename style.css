@@ -1,0 +1,168 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+ 
+body{
+    font-family:Arial,sans-serif;
+}
+ 
+/* Top Bar */
+ 
+.topbar{
+    background:#1696ff;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:8px 50px;
+    font-size:14px;
+}
+ 
+.topbar a{
+    color:white;
+    text-decoration:none;
+}
+ 
+/* Header */
+ 
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    padding:15px 50px;
+}
+ 
+.logo img{
+    width:170px;
+}
+ 
+.nav{
+    display:flex;
+    gap:30px;
+}
+ 
+.nav a{
+    text-decoration:none;
+    color:#555;
+    font-size:14px;
+    font-weight:bold;
+}
+ 
+.nav a:hover{
+    color:#1696ff;
+}
+ 
+.btn-header{
+    background:#1696ff;
+    color:white;
+    padding:12px 25px;
+    border-radius:5px;
+    text-decoration:none;
+}
+ 
+/* Hero */
+ 
+.hero{
+    background: linear-gradient(to right,#0d6efd,#000);
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 80px;
+    min-height:600px;
+}
+ 
+.hero-content{
+    max-width:50%;
+}
+ 
+.hero-content h3{
+    font-size:28px;
+}
+ 
+.hero-content h1{
+    font-size:70px;
+    margin:20px 0;
+}
+ 
+.hero-content p{
+    margin-bottom:30px;
+    line-height:28px;
+}
+ 
+.hero-image img{
+    width:450px;
+    max-width:100%;
+}
+ 
+.btn{
+    background:#1696ff;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:5px;
+}
+ 
+/* Services */
+ 
+.services{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:80px;
+    background:#f7f7f7;
+}
+ 
+.card{
+    background:white;
+    width:300px;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+ 
+.card h3{
+    color:#1696ff;
+    margin-bottom:20px;
+}
+ 
+/* Footer */
+ 
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+ .card {
+    background: white;
+    width: 300px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+ 
+/* Hover (Desktop) */
+.card:hover {
+    transform: scale(1.05);
+    background: #1696ff;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+ 
+.card:hover h3 {
+    color: white;
+}
+ 
+/* Touch/Click Effect */
+.card:active {
+    transform: scale(0.95);
+}
+ 
+ 
